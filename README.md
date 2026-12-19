@@ -1,5 +1,6 @@
 ## Hi there 👋
 
+![Alt text](./goober1186-card.svg)
 <!--
 **Goober1186/Goober1186** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
